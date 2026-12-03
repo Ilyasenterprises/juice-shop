@@ -1,0 +1,9 @@
+name: ynab-setup-ruby-repro
+on: workflow_dispatch
+jobs:
+  ruby:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: ruby/setup-ruby@f9c4492e86def3e644ab32a0ef185eda5b0c20d0 # v1.342.0
+        with:
+          ruby-version: "3.3"
